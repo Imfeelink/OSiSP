@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+tmp*.json
+test_*.json
+*.log.tmp
+~$*.docx
+~$*.pdf
