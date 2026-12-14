@@ -1,0 +1,5 @@
+config_id,label,successes_mean,successes_std,timeouts_mean,timeouts_std
+standard_t10,Стандарт 10 мс,612.6667,5.5076,387.3333,5.5076
+standard_t100,Стандарт 100 мс,1000.0000,0.0000,0.0000,0.0000
+individual_t10,Индивид. 10 мс,1560.6667,27.5379,964.3333,27.5379
+individual_t100,Индивид. 100 мс,2525.0000,0.0000,0.0000,0.0000

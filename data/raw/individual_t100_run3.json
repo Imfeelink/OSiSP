@@ -1,0 +1,43 @@
+{
+  "lab": 4,
+  "variant": 13,
+  "studentId": 61,
+  "seed": 6917,
+  "readers": 3,
+  "writers": 2,
+  "records": 100,
+  "opsPerParticipant": 505,
+  "timeoutMs": 100,
+  "readMs": 2,
+  "writeMs": 5,
+  "attempts": 2525,
+  "successes": 2525,
+  "timeouts": 0,
+  "readerSuccesses": 1515,
+  "writerSuccesses": 1010,
+  "readerTimeouts": 0,
+  "writerTimeouts": 0,
+  "avgWaitMs": 16.2585,
+  "avgWaitSuccessMs": 16.2585,
+  "maxWaitMs": 24.9784,
+  "totalMs": 10248.5938,
+  "throughputOpsPerSec": 246.3753,
+  "maxConcurrentAccess": 1,
+  "violations": {
+    "consistency": 0,
+    "mutualExclusion": 0,
+    "abandoned": 0,
+    "releaseFailures": 0,
+    "waitFailures": 0,
+    "accounting": 0,
+    "resources": 0,
+    "total": 0
+  },
+  "participants": [
+    {"id": 1, "kind": "READER", "tid": 17208, "attempts": 505, "successes": 505, "timeouts": 0, "avgWaitMs": 17.4285, "maxWaitMs": 24.8805},
+    {"id": 2, "kind": "READER", "tid": 9692, "attempts": 505, "successes": 505, "timeouts": 0, "avgWaitMs": 17.4351, "maxWaitMs": 18.4271},
+    {"id": 3, "kind": "READER", "tid": 1632, "attempts": 505, "successes": 505, "timeouts": 0, "avgWaitMs": 17.4336, "maxWaitMs": 24.9784},
+    {"id": 4, "kind": "WRITER", "tid": 8248, "attempts": 505, "successes": 505, "timeouts": 0, "avgWaitMs": 14.5000, "maxWaitMs": 22.1008},
+    {"id": 5, "kind": "WRITER", "tid": 17712, "attempts": 505, "successes": 505, "timeouts": 0, "avgWaitMs": 14.4955, "maxWaitMs": 22.1704}
+  ]
+}

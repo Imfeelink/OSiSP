@@ -1,0 +1,6 @@
+config_id,readers,throughput_mean,throughput_std,timeouts_mean,timeouts_std
+readers_1,1,189.9561,3.8801,106.6667,5.8595
+readers_2,2,247.3900,3.4482,215.6667,6.8069
+standard_t10,3,248.3333,2.1578,387.3333,5.5076
+readers_4,4,260.8198,2.7210,558.0000,3.6056
+readers_6,6,271.2007,4.9129,944.3333,10.2144
