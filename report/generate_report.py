@@ -1182,7 +1182,8 @@ LeaveCriticalSection(&g_logCs);""", 3, "Потокобезопасная зап�
     commit_subject = ""
     try:
         out = subprocess.run(
-            ["git", "-C", str(ROOT), "log", "-1", "--format=%H%n%s"],
+            ["git", "-C", str(ROOT), "log", "-1", "--format=%H%n%s",
+             "--", "src", "tests", "scripts", "data", "diagrams"],
             capture_output=True, text=True, encoding="utf-8",
             errors="replace", timeout=10,
         )
